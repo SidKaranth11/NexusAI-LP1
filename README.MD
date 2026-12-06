@@ -1,5 +1,9 @@
 ---Nexus AI learning phase 1 by Sidhanth Karanth---
 
+Video link:
+https://drive.google.com/file/d/1rAfMPIOHiTu3nqSt5iK8l5jMi5tUbeLO/view?usp=sharing
+(sorry if its a little sloppy, you guys might have to download due to large size).
+
 Step by step process to test:
 1. Clone GitHub repository
 2. Create virtual environemnt and install Python dependencies (in the requirements.txt)
