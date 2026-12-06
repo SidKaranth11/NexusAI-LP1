@@ -8,7 +8,7 @@ Step by step process to test:
 1. Clone GitHub repository
 2. Create virtual environemnt and install Python dependencies (in the requirements.txt)
 3. Configure Gemini API key (your own key in a seperate .env file)
-4. Add TXT documents to dataset/
+4. Creat dataset/ and add TXT documents to it.(I removed the dataset file from the repo).
 5. Run python main.py --build (building vector database locally)
 6. Run streamlit run app.py 
 7. Ask questions and inspect citations (in local browser host)
