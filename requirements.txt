@@ -1,0 +1,7 @@
+sentence-transformers
+faiss-cpu
+langchain-text-splitters
+google-genai
+streamlit
+python-dotenv
+numpy

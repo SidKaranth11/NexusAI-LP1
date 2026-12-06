@@ -1,0 +1,12 @@
+venv/
+.venv/
+__pycache__/
+*.pyc
+.env
+vector_db/*
+!vector_db/.gitkeep
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
